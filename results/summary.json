@@ -1,0 +1,19 @@
+{
+  "alphabet": "𐎀𐎁𐎂𐎃𐎄𐎅𐎆𐎇𐎈𐎉𐎊𐎋𐎌𐎍𐎎𐎏𐎐𐎑𐎒𐎓𐎔𐎕𐎖𐎗𐎘𐎙𐎚𐎛𐎜𐎝",
+  "base_font_size": 64,
+  "experiment_font_size": 56,
+  "base": {
+    "best_string": "𐎀𐎁𐎂𐎃𐎄𐎅𐎆𐎇𐎈𐎉𐎊𐎋𐎌𐎍𐎎𐎏𐎐𐎑𐎒𐎓𐎔𐎕𐎖𐎗𐎘𐎙𐎚𐎛𐎜𐎝",
+    "errors": 0,
+    "accuracy_percent": 100.0,
+    "error_positions": []
+  },
+  "experiment": {
+    "best_string": "𐎐𐎁𐎂𐎃𐎄𐎅𐎆𐎇𐎈𐎉𐎊𐎋𐎌𐎍𐎎𐎏𐎐𐎑𐎒𐎓𐎔𐎕𐎖𐎗𐎘𐎙𐎚𐎛𐎜𐎝",
+    "errors": 1,
+    "accuracy_percent": 96.67,
+    "error_positions": [
+      1
+    ]
+  }
+}
